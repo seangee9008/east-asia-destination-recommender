@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>East Asia trip map</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="explore">
+<div class="frame">
+<div id="map" role="region" aria-label="Map"></div>
+<header class="glass">
+  <div class="brand"><h1>Where to go, and when</h1><nav data-here="./"></nav></div>
+</header>
+<div class="controls">
+  <fieldset id="season" class="seg glass"><legend>Season</legend></fieldset>
+  <details class="more glass"><summary>Options</summary>
+    <div>
+      <fieldset id="scores" class="seg"><legend>Scores</legend></fieldset>
+      <label>Budget <select id="budget"></select></label>
+      <label id="countrybox">Country <select id="country"></select></label>
+    </div>
+  </details>
+</div>
+<div class="zoom">
+  <div class="glass"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button></div>
+  <button id="tilt" class="glass" aria-pressed="true">3D</button>
+  <button id="reset" class="glass">Reset</button>
+</div>
+<aside class="glass">
+  <p id="notice" hidden><strong>Sample data.</strong> Every score and quote here is made up, so don't plan a trip with it yet.</p>
+  <section id="route"></section>
+  <section id="detail" aria-live="polite"></section>
+</aside>
+<div class="legend glass">
+  <span>Didn't work, 25% or less</span><i></i><span>Worked, 75% or more</span>
+  <span id="mapnote" role="status"></span>
+</div>
+</div>
+<script src="lib/d3.min.js"></script>
+<script src="lib/topojson-client.min.js"></script>
+<script src="shared.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

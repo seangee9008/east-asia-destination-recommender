@@ -1,0 +1,60 @@
+/* The trip plan page. Class names start with trip- so they can't clash with style.css. */
+.trip-fields { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.trip form label { font-size: 13px; color: var(--muted); }
+.trip form label select { display: block; width: 100%; min-height: 42px; color: var(--ink); }
+.trip-stop-head { display: grid; grid-template-columns: auto 1fr 90px auto; gap: 12px; align-items: end; }
+.trip-stop-head button { min-height: 42px; }
+.trip-number { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font: 700 18px var(--display); }
+.trip-picks { display: grid; gap: 10px; }
+.trip-picks label { display: flex; gap: 10px; align-items: flex-start; font-size: 15px !important; color: var(--ink) !important; cursor: pointer; }
+.trip-picks input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: var(--accent); }
+.trip .lead { margin: 14px 0 6px; }
+.trip-buttons { flex-wrap: wrap; }
+.trip-check { border: 2px solid var(--accent); }
+.trip-check h3 { margin-top: 0; }
+.trip-total { font: 750 38px/1.1 var(--display); letter-spacing: -.02em; }
+.trip-chart { margin: 20px 0 8px; }
+.trip-row { display: grid; grid-template-columns: 116px 1fr 84px; gap: 12px; align-items: center; min-height: 36px; }
+.pair .trip-row { grid-template-columns: 84px 1fr 78px; }
+.trip-plot { position: relative; height: 36px; display: block; }
+.trip-grid { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--line); }
+.trip-bar { position: absolute; top: 10px; height: 16px; border-radius: 4px; background: var(--c1); }
+.trip-bar.faint { background: color-mix(in srgb, var(--c1) 45%, var(--bg)); }
+.trip-axis { min-height: 20px; font-size: 12px; color: var(--muted); }
+.trip-axis .trip-plot { height: 18px; }
+.trip-axis .trip-plot span { position: absolute; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+.trip-columns { align-items: flex-end; gap: 14px; min-height: 140px; }
+.trip-columns div { max-width: 76px; text-align: center; }
+.trip-columns i { background: var(--c1); border-radius: 4px 4px 0 0; margin: 4px 0; }
+.trip table td:last-child, .trip table th:last-child { text-align: left; }
+.trip-stop { overflow: hidden; }
+.trip-photo { position: relative; height: 230px; margin: -20px -20px 0; background: linear-gradient(160deg, #3d6a80, #16303f); color: #fff; }
+.trip-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.trip-photo > div { position: absolute; inset: auto 0 0; padding: 60px 20px 14px; background: linear-gradient(transparent, rgb(4 14 22 / .86)); }
+.trip-photo h2 { margin: 0; font-size: 32px; }
+.trip a.credit { font-size: 11.5px; color: var(--muted); }
+.trip-days li { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 6px 0; }
+.trip-list > li { padding: 14px 0; border-top: 1px solid var(--line); }
+.trip-line { display: flex; justify-content: space-between; gap: 16px; }
+.trip-line .num { font-weight: 700; white-space: nowrap; }
+.trip-list p { margin: 3px 0; }
+.trip-proof { font-size: 13.5px; margin-top: 6px; }
+.trip-proof strong::before { display: inline-block; width: 18px; }
+.trip-proof.ok strong::before { content: "✓"; }
+.trip-proof.half strong::before { content: "~"; }
+.trip-proof.no { color: var(--muted); }
+.trip-proof.no strong::before { content: "?"; }
+.trip-proof summary { margin: 0; padding: 4px 0; }
+.trip-proof blockquote { margin: 0 0 4px; padding-left: 10px; border-left: 3px solid var(--line); overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .trip-fields { grid-template-columns: 1fr 1fr; } .trip-fields label:first-child { grid-column: 1 / -1; }
+  .trip-stop-head { grid-template-columns: auto 1fr 74px; } .trip-stop-head button { grid-column: 2 / -1; }
+  .trip-total { font-size: 28px; } .trip-row { grid-template-columns: 90px 1fr 62px; gap: 8px; } .trip-photo { margin: -16px -16px 0; height: 190px; }
+}
+@media print {
+  .rail, .page header.scene, .page nav, .trip-buttons, .trip-check, #float, #notice button { display: none !important; }
+  :root:root:root { color-scheme: light; --bg: #fff; --panel: #fff; --soft: #e9eff1; --ink: #10202b; --muted: #55656f; --line: #d8e0e4; --accent: #b4356b; --on-accent: #fff; --high: #1f74d1; --c1: #257de0; --notice: #ffeebb; --lead: #7a4a00; }
+  body.page { padding: 0; background: #fff; font-size: 12px; } article { max-width: none; padding: 0; } article section { margin-top: 22px; }
+  .card { break-inside: avoid-page; } .trip-photo { height: 130px; } .trip-list > li, .trip-chart, .trip-columns { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

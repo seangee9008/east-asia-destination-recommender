@@ -1,0 +1,179 @@
+# Source shortlist. Nothing here is final until `python src/ingest.py vet` passes it.
+#
+# status:
+#   confirmed  - format, length and recency were seen on a public listing (Dec 2026)
+#   candidate  - lens fits, but length or logistics depth is unconfirmed: vet decides
+# local_or_repeat / sponsored are source-level DEFAULTS; clip-level review overrides them.
+# `include` / `exclude` are case-insensitive regexes matched against episode titles.
+
+sources:
+  # ---------------- Japan ----------------
+  - id: trash_taste
+    name: Trash Taste
+    country: Japan
+    kind: rss
+    itunes_id: 1518683867
+    source_type: podcast_spotify
+    lens: candid resident podcast (required anchor)
+    status: confirmed
+    local_or_repeat: 1
+    sponsored: 0            # ad reads are caught per clip
+    quota: 4                # few 2024+ episodes are about Japan travel; see README
+    include: 'review of japan|worst area in japan|ate everything in japan|across tokyo|abroadinjapan|abroad in japan|travel|trip'
+    exclude: 'anime|gaming|switzerland|portugal|hawaii|america|australia|southeast asia|tier list|awards'
+    smoke_title: 'Brutally Honest Review of Japan'
+
+  - id: abroad_in_japan
+    name: Abroad in Japan (podcast)
+    country: Japan
+    kind: rss
+    url: https://feeds.acast.com/public/shows/abroadinjapan
+    source_type: podcast_spotify
+    lens: resident / regional (long-time Tohoku focus), news-driven
+    status: confirmed       # episodes run about 28-46 min, some under 20
+    local_or_repeat: 1
+    sponsored: 0
+    quota: 8
+    include: 'travel|train|avoid|tourist|okinawa|kyoto|tokyo|osaka|hokkaido|tohoku|kyushu|cycle|summer|winter|snow|heat|expensive|hotel|shibuya|town'
+
+  - id: solo_solo_travel
+    name: Solo Solo Travel
+    country: Japan
+    kind: youtube
+    url: https://www.youtube.com/@SoloSoloTravel/videos
+    source_type: youtube_video
+    lens: rail / ferry / capsule-hotel transit
+    status: candidate       # check that it has usable speech or captions
+    local_or_repeat: 1
+    sponsored: 0
+    quota: 6
+    # the channel also covers other countries and flight reviews
+    include: 'japan|tokyo|osaka|fuji|shinkansen|🇯🇵'
+    exclude: 'airline|airways|flight|flying|business class|korea|shanghai'
+
+  - id: krewe_of_japan
+    name: Krewe of Japan
+    country: Japan
+    kind: rss
+    url: https://feeds.simplecast.com/xWPUkWYL
+    source_type: podcast_spotify
+    lens: secondary regions with guests
+    status: candidate       # ~56 min average, but many travel episodes predate 2024
+    local_or_repeat: 0
+    sponsored: 0            # set 1 on clips where a tourism-board guest speaks
+    quota: 6
+    include: 'travel|destination|prefecture|summer|winter|festival'
+
+  # ---------------- South Korea ----------------
+  - id: vamos_a_jeju
+    name: Vamos a Jeju!
+    country: South Korea
+    kind: rss
+    itunes_id: 1867552706
+    source_type: podcast_spotify
+    lens: regional DIY / season trade-offs (Jeju only)
+    status: confirmed       # 30-45 min episodes, weekly, 2026
+    local_or_repeat: 1
+    sponsored: 0
+    quota: 8
+
+  - id: igobart
+    name: iGoBart
+    country: South Korea
+    kind: youtube
+    url: https://www.youtube.com/@iGoBart/videos
+    source_type: youtube_video
+    lens: slow / walking, overlooked places, resident since 2017
+    status: candidate       # video length unconfirmed; has held promotional ambassador roles
+    local_or_repeat: 1
+    sponsored: 0
+    quota: 8
+    exclude: 'north korea|pyongyang'
+
+  - id: soju_sessions
+    name: The Soju Sessions
+    country: South Korea
+    kind: rss
+    itunes_id: 1691118510
+    source_type: podcast_spotify
+    lens: candid resident podcast (Cheongju-based)
+    status: candidate       # long enough, but heavy on expat banter
+    local_or_repeat: 1
+    sponsored: 0
+    quota: 6
+    include: 'travel|trip|subway|busan|jeju|summer|winter|chuseok|seollal|train|bus'
+
+  # ---------------- China ----------------
+  - id: little_chinese_everywhere
+    name: Little Chinese Everywhere
+    country: China
+    kind: youtube
+    url: https://www.youtube.com/@littlechineseeverywhere/videos
+    source_type: youtube_video
+    lens: regional / rural, buses and hostels, resident
+    status: confirmed       # ~25 min typical; a share will fall under the 20 min floor
+    local_or_repeat: 1
+    sponsored: 0
+    quota: 8
+
+  - id: blondie_in_china
+    name: Blondie in China
+    country: China
+    kind: youtube
+    url: https://www.youtube.com/@BlondieinChina/videos
+    source_type: youtube_video
+    lens: repeat resident, city-by-city, trains (food-heavy)
+    status: candidate       # length unconfirmed
+    local_or_repeat: 1
+    sponsored: 0
+    quota: 8
+
+# YouTube keyword searches for `python src/discover.py` (yt-dlp, no API key). Japan only for now.
+search:
+  queries:
+    - Japan travel mistakes
+    - Japan trip honest review what went wrong
+    - Japan trip regrets worth it
+    - Japan in winter travel vlog
+    - Hokkaido winter trip
+    - Tohoku winter road trip
+    - Japan in summer heat travel
+    - Japan July August trip
+    - Hokkaido summer road trip
+    - Okinawa trip vlog
+    - Japan rainy season June travel
+    - Japan cherry blossom trip vlog
+    - Japan spring April trip itinerary
+    - Japan Golden Week travel crowds
+    - Kyoto spring trip crowds
+    - Japan autumn trip vlog
+    - Kyoto November autumn leaves trip
+    - Japan October trip vlog
+    - Tohoku trip
+    - Kyushu road trip
+    - Shikoku trip
+    - Kanazawa Takayama trip
+    - Hiroshima Onomichi trip
+    - Nagano Japanese Alps trip
+    - Tottori Shimane trip
+    - rural Japan solo travel
+    - Japan with kids family trip
+    - cycling across Japan trip
+
+articles:
+  # publish_date is REQUIRED by the schema. Evergreen pages have none, so enter the
+  # page's own "last updated" date by hand after checking it. Blank = skipped.
+  - {id: seat61_japan,  country: Japan,       pub: The Man in Seat 61, url: 'https://www.seat61.com/Japan.htm',      publish_date: , local_or_repeat: 1, sponsored: 0, lens: rail systems}
+  - {id: seat61_korea,  country: South Korea, pub: The Man in Seat 61, url: 'https://www.seat61.com/SouthKorea.htm', publish_date: , local_or_repeat: 1, sponsored: 0, lens: rail systems}
+  - {id: korvia_transit, country: South Korea, pub: Korvia, url: 'https://www.korvia.com/magazine/korea-public-transportation-guide', publish_date: , local_or_repeat: 1, sponsored: 0, lens: resident transit and payment cards}
+  - {id: seat61_china,  country: China,       pub: The Man in Seat 61, url: 'https://www.seat61.com/China.htm',      publish_date: , local_or_repeat: 1, sponsored: 0, lens: rail systems}
+  # Still needed for the smoke gate (2 per country): one more Japan and one more China article.
+
+rejected:
+  - {name: Japan Travel Podcast with Yuki Tanaka, why: 'show blurb is word-for-word the same template as the Wei Chen show; looks mass-produced'}
+  - {name: China Travel Podcast with Wei Chen, why: 'same template, new episode daily, about 9 minutes'}
+  - {name: China Travel Advisory, why: 'about 3 minute episodes'}
+  - {name: Trash Taste Highlights / Trash Taste Shorts, why: 'clip channels'}
+  - {name: The Tokyo Cheapo Podcast, why: 'no sign of episodes in the 2024+ window'}
+  - {name: Trip.com guides, why: 'the seller recommending itself; use only with sponsored=1'}
+  - {name: hellochinatrip.com, why: 'its own pages contradict each other on 12306 registration'}

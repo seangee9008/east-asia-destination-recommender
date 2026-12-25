@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How sure is the trip model?</title>
+<link rel="icon" href="data:,">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+<header>
+  <div class="brand"><h1>How sure is it?</h1><nav data-here="model.html"></nav></div>
+</header>
+<p id="notice" hidden><strong>Sample data.</strong> These clips are made up from known answers, so we can check the method. The results say nothing about real trips.</p>
+<article>
+  <p id="verdict" class="lead"></p>
+  <p id="scope" class="muted"></p>
+
+  <section>
+    <h2>Does it beat a simple guess?</h2>
+    <p>Each model predicted clips from channels it had never seen. Further right means smaller errors than always guessing the overall average.</p>
+    <div id="compare" class="chart"></div>
+    <p class="muted">Error is the Brier score. Bars are 95% ranges from resampling whole episodes. If two bars overlap a lot, neither model clearly wins.</p>
+  </section>
+
+  <section>
+    <h2>Thin evidence gets pulled toward the middle</h2>
+    <p>Each dot is one place in one season. A plain average jumps to 0% or 100% after a clip or two. The model holds back until more clips agree.</p>
+    <div id="shrink" class="chart"></div>
+    <p class="muted">Bigger dots have more clips. Dots on the diagonal kept their plain average.</p>
+  </section>
+
+  <section>
+    <h2>Every place, with its range</h2>
+    <div class="filters"><fieldset id="fseason" class="seg"><legend>Season</legend></fieldset><label>Country <select id="fcountry"></select></label></div>
+    <div id="forest" class="chart"></div>
+    <p id="forestnote" class="muted"></p>
+  </section>
+
+  <section>
+    <h2>What makes the difference</h2>
+    <p>How much each factor moves the odds. Near zero means it barely matters. A long bar means the clips can't tell yet.</p>
+    <div id="sigma" class="chart"></div>
+    <p id="sponsor"></p>
+  </section>
+
+  <section>
+    <h2>How the ranges are found</h2>
+    <p>The model can't be solved exactly, so MCMC explores it: a walker wanders through possible explanations and spends more time in the likelier ones. Metropolis, written from scratch here, takes small random steps. NUTS follows the slope and takes long, informed ones.</p>
+    <div class="player"><button id="play" class="primary">Play the first 250 steps</button><span id="step" class="muted num"></span></div>
+    <div class="pair"><div><h3>Metropolis</h3><div id="walk-metropolis" class="chart"></div></div><div><h3>NUTS</h3><div id="walk-nuts" class="chart"></div></div></div>
+    <h3>Four walkers from different starts</h3>
+    <p>Healthy walkers overlap and look like static. Slow drifts mean the sampler needs more steps.</p>
+    <div class="pair"><div><h4>Metropolis</h4><div id="trace-metropolis" class="chart"></div></div><div><h4>NUTS</h4><div id="trace-nuts" class="chart"></div></div></div>
+    <div id="checks" class="scroll"></div>
+    <p id="agree"></p>
+  </section>
+
+  <section>
+    <h2>How many simulations are enough?</h2>
+    <p id="mctext"></p>
+    <div id="monte" class="chart"></div>
+  </section>
+
+  <section>
+    <h2>Can you believe the ranges?</h2>
+    <div class="pair">
+      <div><h3>Do ranges keep their promise?</h3><div id="cover" class="chart"></div><p id="covernote" class="muted"></p></div>
+      <div><h3>When it says 70%, is it 70%?</h3><div id="calib" class="chart"></div><p class="muted">Clips from unseen channels, grouped by predicted chance. The number is clips per group.</p></div>
+    </div>
+    <h3>Would fake data from the model look like the real clips?</h3>
+    <p>The model invented 1,000 datasets. The line marks the actual clips. A line far out in the tail means the model misses something.</p>
+    <div id="ppc" class="triple"></div>
+    <h3>What the clips taught it</h3>
+    <p>Estimated chances across all places, before and after seeing any clips.</p>
+    <div id="prior" class="chart"></div>
+  </section>
+
+  <section id="ordertest" hidden>
+    <h2>Does labeling in a smart order help?</h2>
+    <p id="ordertext"></p>
+    <div id="order" class="chart"></div>
+    <p class="muted">Tested on 60 made-up datasets where the true answers are known. Lower is better.</p>
+  </section>
+
+  <section id="searchtest" hidden>
+    <h2>Does search by meaning find better clips?</h2>
+    <p id="searchtext"></p>
+    <div id="search" class="chart"></div>
+    <p class="muted">Bars are 95% ranges from resampling the questions. Claude wrote the questions and marked the right clips before any search ran. No person has checked them.</p>
+  </section>
+
+  <section>
+    <h2>Limits</h2>
+    <ul class="plain">
+      <li>It estimates whether a creator would say the trip worked, not whether yours will. People post the trips worth talking about.</li>
+      <li>Sponsored clips are adjusted for, but creators who quietly skip bad trips are not.</li>
+      <li>A label of 0.5 counts as half a success and half a failure.</li>
+    </ul>
+    <details><summary>All the numbers</summary><div id="table" class="scroll"></div></details>
+  </section>
+</article>
+<div id="float" hidden></div>
+<script src="lib/d3.min.js"></script>
+<script src="shared.js"></script>
+<script src="model.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "results": {
+  "rules": {
+   "dev": {
+    "right": 25,
+    "of": 25,
+    "should_have_declined": 0,
+    "seconds": 0.0
+   },
+   "test": {
+    "right": 25,
+    "of": 25,
+    "should_have_declined": 0,
+    "seconds": 0.0
+   },
+   "hard": {
+    "right": 5,
+    "of": 25,
+    "should_have_declined": 3,
+    "seconds": 0.0
+   }
+  },
+  "reader": {
+   "dev": {
+    "right": 8,
+    "of": 25,
+    "should_have_declined": 2,
+    "seconds": 0.48
+   },
+   "test": {
+    "right": 7,
+    "of": 25,
+    "should_have_declined": 2,
+    "seconds": 0.45
+   },
+   "hard": {
+    "right": 5,
+    "of": 25,
+    "should_have_declined": 3,
+    "seconds": 0.48
+   }
+  },
+  "agent": {
+   "dev": {
+    "right": 1,
+    "of": 25,
+    "should_have_declined": 3,
+    "seconds": 0.96
+   },
+   "test": {
+    "right": 4,
+    "of": 25,
+    "should_have_declined": 2,
+    "seconds": 0.97
+   },
+   "hard": {
+    "right": 1,
+    "of": 25,
+    "should_have_declined": 3,
+    "seconds": 1.01
+   }
+  },
+  "fallback": {
+   "dev": {
+    "right": 25,
+    "of": 25,
+    "should_have_declined": 0,
+    "seconds": 0.0
+   },
+   "test": {
+    "right": 25,
+    "of": 25,
+    "should_have_declined": 0,
+    "seconds": 0.0
+   },
+   "hard": {
+    "right": 6,
+    "of": 25,
+    "should_have_declined": 3,
+    "seconds": 0.0
+   }
+  }
+ }
+}

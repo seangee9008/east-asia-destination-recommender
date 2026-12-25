@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trip plan</title>
+<link rel="icon" href="data:,">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="trip.css">
+</head>
+<body class="page">
+<header>
+  <div class="brand"><h1>Trip plan</h1><nav data-here="trip.html"></nav></div>
+</header>
+<p id="notice" hidden><strong>Sample data.</strong> The scores here are made up, so don't plan a trip with them yet.</p>
+<article class="trip">
+  <p id="offline" class="lead" hidden>This page needs the local server. Run <code>.venv/bin/python studio/server.py</code> from the project folder, then reload.</p>
+  <form id="plan" hidden></form>
+  <div id="report" hidden></div>
+</article>
+<div id="float" hidden></div>
+<script src="lib/d3.min.js"></script>
+<script src="shared.js"></script>
+<script src="trip.js"></script>
+</body>
+</html>

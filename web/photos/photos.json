@@ -1,0 +1,808 @@
+{
+ "places": {
+  "Tokyo": "Sensō-ji",
+  "Kyoto": "Yasaka Pagoda",
+  "Osaka": "Dōtonbori",
+  "Hokkaido": "Blue Pond (Biei)",
+  "Tohoku": "Ginzan Onsen",
+  "Kyushu": "Mount Aso",
+  "Hokuriku": "Kenroku-en",
+  "Hiroshima": "Itsukushima Shrine",
+  "Okinawa": "Kabira Bay",
+  "Nagano": "Matsumoto Castle",
+  "Shikoku": "Iya Valley",
+  "San'in": "Tottori Sand Dunes",
+  "Takayama": "Shirakawa, Gifu (village)",
+  "Nara": "Tōdai-ji",
+  "Ibaraki": "Hitachi Seaside Park",
+  "Niigata": "Sado Island",
+  "Hakone": "Lake Ashi",
+  "Mount Fuji": "Mount Fuji"
+ },
+ "articles": {
+  "Amami Ōshima": {
+   "lat": 28.32638889,
+   "lon": 129.37472222,
+   "file": "925fa36ab321.jpg",
+   "by": "TANAKA Juuyoh (田中十洋)",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amami_beach.jpg"
+  },
+  "Arakurayama Sengen Park": {
+   "lat": 35.50119444,
+   "lon": 138.80138889,
+   "file": "7ddc174ed8a8.jpg",
+   "by": "https://www.flickr.com/photos/reggiepen/",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chuurei-tou_Fujiyoshida_17025277650_c59733d6ba_o.jpg"
+  },
+  "Arashiyama": {
+   "lat": 35.015096,
+   "lon": 135.670667,
+   "file": "76ce153c3fdf.jpg",
+   "by": "lumoplank",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arashiyama,_Part_II_-_Arashiyama7534.jpg"
+  },
+  "Awa Dance Festival": {
+   "lat": null,
+   "lon": null,
+   "file": "55b7531ee535.jpg",
+   "by": "Stemu2000 www.stefansblog.com",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Awa_Odori_Tokushima_Aug2009.jpg"
+  },
+  "Biei, Hokkaido": {
+   "lat": 43.58333333,
+   "lon": 142.46666667,
+   "file": "80f07d70dd9e.jpg",
+   "by": "Jialiang Gao www.peace-on-earth.org",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Biei_Hokkaido.jpg"
+  },
+  "Blue Pond (Biei)": {
+   "lat": 43.493583,
+   "lon": 142.614028,
+   "file": "39122c740310.jpg",
+   "by": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Biei_Blue-pond.jpg"
+  },
+  "Byōdō-in": {
+   "lat": 34.88944444,
+   "lon": 135.80777778,
+   "file": "3fbd2ab986f2.jpg",
+   "by": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in,_November_2016_-01.jpg"
+  },
+  "Canal City Hakata": {
+   "lat": 33.59111111,
+   "lon": 130.41055556
+  },
+  "Cape Nosappu": {
+   "lat": 43.38527778,
+   "lon": 145.81722222,
+   "file": "c3a2a7f08c48.jpg",
+   "by": "FoxyStranger Kawasaki",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nosappu.jpg"
+  },
+  "Chitose, Hokkaido": {
+   "lat": 42.81666667,
+   "lon": 141.65
+  },
+  "Daisetsuzan Sōunkyō Kurodake Ropeway": {
+   "lat": 43.71775,
+   "lon": 142.94372222,
+   "file": "1fb4b33c1b77.jpg",
+   "by": "Mukasora (talk)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gondola_of_Daisetsuzan_Sounkyo_Kurodake_Ropeway.jpg"
+  },
+  "Dōgo Onsen": {
+   "lat": 33.85194444,
+   "lon": 132.78638889,
+   "file": "266e30c0e73d.jpg",
+   "by": "Japanexperterna.se",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dogo_onsen_honkan_long_exposure.jpg"
+  },
+  "Dōtonbori": {
+   "lat": 34.668708,
+   "lon": 135.501308,
+   "file": "defa8ed29ce0.jpg",
+   "by": "Type specimen",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_Ebisu_Bridge.jpg"
+  },
+  "Expo Commemoration Park": {
+   "lat": 34.81012222,
+   "lon": 135.5276,
+   "file": "5809d7ac5c7e.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan04s3.jpg"
+  },
+  "Farm Tomita": {
+   "lat": 43.41944444,
+   "lon": 142.42777778,
+   "file": "6b6305347a5a.jpg",
+   "by": "t-konno",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E5%AF%8C%E7%94%B0%EF%BC%88Farm_Tomita%EF%BC%89_-_panoramio_(2).jpg"
+  },
+  "Fujikawaguchiko": {
+   "lat": 35.49725,
+   "lon": 138.75494444,
+   "file": "2792ffe0d6f2.jpg",
+   "by": "Guilhem Vellut from Annecy, France",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fujikawaguchiko_2013-11-13_(10863157174).jpg"
+  },
+  "Fujisan Station": {
+   "lat": 35.48361111,
+   "lon": 138.79583333,
+   "file": "f81c45fa5ba7.jpg",
+   "by": "Filler",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fujisan_sta.jpg"
+  },
+  "Fushimi Inari-taisha": {
+   "lat": 34.96722222,
+   "lon": 135.77277778,
+   "file": "f1adc22b62e8.jpg",
+   "by": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg"
+  },
+  "Fushimi-ku, Kyoto": {
+   "lat": 34.93611111,
+   "lon": 135.76138889,
+   "file": "02fe0a19d8e1.jpg",
+   "by": "投稿者が撮影",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fushimi_momoyaja_jyou_04.jpg"
+  },
+  "Ginzan Onsen": {
+   "lat": null,
+   "lon": null,
+   "file": "1f82f357b7ee.jpg",
+   "by": "ume-y",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_Ginzan_Onsen_(7809473788).jpg"
+  },
+  "Gion Matsuri": {
+   "lat": null,
+   "lon": null,
+   "file": "b095dac77e3a.jpg",
+   "by": "Stéfan",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yoiyama_-_The_Gion_Festival_-_July_14,_2008.jpg"
+  },
+  "Hakata ramen": {
+   "lat": null,
+   "lon": null,
+   "file": "5a82c7800246.jpg",
+   "by": "No machine-readable author provided. Schellack assumed (based on copyright claim",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen.JPG"
+  },
+  "Hanamachi": {
+   "lat": null,
+   "lon": null
+  },
+  "Heian Shrine": {
+   "lat": 35.01666667,
+   "lon": 135.78222222,
+   "file": "362704fd0c51.jpg",
+   "by": "KENPEI",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Heian-jing%C5%AB_daigokuden.jpg"
+  },
+  "Hitachi Seaside Park": {
+   "lat": 36.40055556,
+   "lon": 140.59138889,
+   "file": "11512fd2d8c6.jpg",
+   "by": "Kakidai",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2025_Hitachi_Seaside_Park_2.jpg"
+  },
+  "Itsukushima Shrine": {
+   "lat": null,
+   "lon": null,
+   "file": "29465758a80b.jpg",
+   "by": "redlegsfan21",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_(13890465459).jpg"
+  },
+  "Itō, Shizuoka": {
+   "lat": 34.96572222,
+   "lon": 139.10186111
+  },
+  "Iwatayama Monkey Park": {
+   "lat": 35.008938,
+   "lon": 135.674681,
+   "file": "17840a41dea2.jpg",
+   "by": "Minseong Kim",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iwatayama_Monkey_Park.jpg"
+  },
+  "Iya Valley": {
+   "lat": 33.87527778,
+   "lon": 133.83527778,
+   "file": "d228a728fc73.jpg",
+   "by": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iya_Valley_seen_from_the_Iya_Valley_Observatory_001.jpg"
+  },
+  "Kabira Bay": {
+   "lat": 24.44611111,
+   "lon": 124.14027778,
+   "file": "fb17094ce8f2.jpg",
+   "by": "Tokyo-Good",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kabira-Bay-Kabira-park-2019.jpg"
+  },
+  "Kakunodate, Akita": {
+   "lat": 39.599273,
+   "lon": 140.561494,
+   "file": "4d098c39e3b3.jpg",
+   "by": "(Hiroshi Sakamoto) 坂本 洋",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bukeyashiki_Street_in_Kakunodate_20060506.jpg"
+  },
+  "Kamishihoro, Hokkaido": {
+   "lat": 43.23277778,
+   "lon": 143.29583333
+  },
+  "Kamo River": {
+   "lat": 34.931416,
+   "lon": 135.737236,
+   "file": "238f50e1959d.jpg",
+   "by": "Moja",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kamogawa_sakura.jpg"
+  },
+  "Kanazawa": {
+   "lat": 36.56105556,
+   "lon": 136.65641667,
+   "file": "44d494c114d5.jpg",
+   "by": "金沢市",
+   "license": "CC BY 2.1 jp",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%9B%E6%B9%96%E5%8F%B0%EF%BC%92.jpg"
+  },
+  "Kanazawa Castle": {
+   "lat": null,
+   "lon": null,
+   "file": "136dbda97855.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:131109_Kanazawa_Castle_Kanazawa_Ishikawa_pref_Japan01s5p.jpg"
+  },
+  "Karuizawa": {
+   "lat": 36.34861111,
+   "lon": 138.59694444,
+   "file": "b982b667ed55.jpg",
+   "by": "lumoplank",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Karuizawa_-_Karuizawa6413.jpg"
+  },
+  "Karuizawa Station": {
+   "lat": null,
+   "lon": null,
+   "file": "1430cc06858b.jpg",
+   "by": "663highland",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:260322_Karuizawa_Station_Karuizawa_Japan01s3.jpg"
+  },
+  "Karuizawa, Nagano": {
+   "lat": 36.34861111,
+   "lon": 138.59694444,
+   "file": "b982b667ed55.jpg",
+   "by": "lumoplank",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Karuizawa_-_Karuizawa6413.jpg"
+  },
+  "Kasuga-taisha": {
+   "lat": 34.68138889,
+   "lon": 135.84833333,
+   "file": "6c987fd38452.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Kasuga-taisha11bs3200.jpg"
+  },
+  "Kenroku-en": {
+   "lat": 36.561944,
+   "lon": 136.6625,
+   "file": "22f319eb041f.jpg",
+   "by": "Japanexperterna.se",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stone_lantern_Kenrokuen.jpg"
+  },
+  "Kitano Tenmangū": {
+   "lat": 35.03111111,
+   "lon": 135.73527778,
+   "file": "018576912c5d.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_Kyoto_Japan41s3s4592.jpg"
+  },
+  "Kiyomizu-dera": {
+   "lat": 34.995,
+   "lon": 135.785,
+   "file": "e5802f917cee.jpg",
+   "by": "Jordy Meow",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg"
+  },
+  "Kurobe Gorge Railway": {
+   "lat": null,
+   "lon": null,
+   "file": "c2c7b334cf31.jpg",
+   "by": "掬茶",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_Yamabiko_Bridge_over_the_Kurobe_River.jpg"
+  },
+  "Kyoto Imperial Palace": {
+   "lat": 35.02527778,
+   "lon": 135.76222222,
+   "file": "c3edeb547076.jpg",
+   "by": "加茂川の民",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E3%81%97%E3%81%8D%E4%BA%AC%E9%83%BD%E5%BE%A1%E6%89%80.jpg"
+  },
+  "Lake Akan": {
+   "lat": 43.45166667,
+   "lon": 144.09861111,
+   "file": "752f3319b520.jpg",
+   "by": "Inti-sol",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Akanko.JPG"
+  },
+  "Lake Ashi": {
+   "lat": 35.20972222,
+   "lon": 139.00444444,
+   "file": "6ef20bc98fb0.jpg",
+   "by": "663highland",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:260505_Moto-Hakone_Hakone_Japan01s3.jpg"
+  },
+  "Lake Biwa": {
+   "lat": 35.255,
+   "lon": 136.08,
+   "file": "db265f4d7760.jpg",
+   "by": "Zairon",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Otsu_Mangetsu-ji_Ukimido_View_to_Lake_Biwa_6.jpg"
+  },
+  "Lake Kawaguchi": {
+   "lat": 35.515,
+   "lon": 138.75666667,
+   "file": "86241faedeb6.jpg",
+   "by": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Lake_Kawaguchi_20170206.jpg"
+  },
+  "Lake Kussharo": {
+   "lat": 43.6275,
+   "lon": 144.32944444,
+   "file": "eed80c6a4278.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:130713_Lake_Kussharo_Teshikaga_Hokkaido_Japan01s5.jpg"
+  },
+  "Lake Mashū": {
+   "lat": 43.58333333,
+   "lon": 144.51666667,
+   "file": "d8664117cc0f.jpg",
+   "by": "Kpravin2",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_Mash%C5%AB_Japan_during_wintertime_in_Akan_National_Park_Hokkaid%C5%8D.jpg"
+  },
+  "Lake Sai": {
+   "lat": 35.49833333,
+   "lon": 138.68527778,
+   "file": "9c8d96423ce7.jpg",
+   "by": "lumoplank",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Saiko_-_Saiko6828.jpg"
+  },
+  "Lake Tōya": {
+   "lat": 42.57888889,
+   "lon": 140.85444444,
+   "file": "9b7c99799fc7.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:130922_Lake_Toya_Toyako_Hokkaido_Japan03s3.jpg"
+  },
+  "Maruyama Park (Kyoto)": {
+   "lat": 35.00333333,
+   "lon": 135.78138889,
+   "file": "3459511c1894.jpg",
+   "by": "663highland",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:251213_Maruyama_Park_Kyoto_Japan08s3.jpg"
+  },
+  "Matsumoto Castle": {
+   "lat": 36.23888889,
+   "lon": 137.96916667,
+   "file": "12c17590db3a.jpg",
+   "by": "Lightning toothed whale (稲妻ノ歯鯨) This photo was taken with Canon EOS 500D",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_Keep_Tower.jpg"
+  },
+  "Matsuyama": {
+   "lat": 33.83333333,
+   "lon": 132.76666667,
+   "file": "58ce71a6da5c.jpg",
+   "by": "RachelH_",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Botchan_Train_at_Dogo_Onsen_Station.jpg"
+  },
+  "Matsuyama Castle (Iyo)": {
+   "lat": 33.845539,
+   "lon": 132.765722,
+   "file": "07c1b17e5690.jpg",
+   "by": "Jyo81 (ja: User)",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Matsuyama_castle(Iyo)6.JPG"
+  },
+  "Meiji Shrine": {
+   "lat": 35.67611111,
+   "lon": 139.69916667,
+   "file": "162d1ea62042.jpg",
+   "by": "Akonnchiroll",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_2023-3.jpg"
+  },
+  "Mount Aso": {
+   "lat": 32.88444444,
+   "lon": 131.10388889,
+   "file": "565f2f5c62e1.jpg",
+   "by": "날개",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kusasenrigahama,_part_of_Mount_Aso.JPG"
+  },
+  "Mount Fuji": {
+   "lat": 35.36083333,
+   "lon": 138.7275,
+   "file": "c7b8818ac970.jpg",
+   "by": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+  },
+  "Mount Kuro (Hokkaido)": {
+   "lat": 43.6975,
+   "lon": 142.92027778,
+   "file": "932b886e4392.jpg",
+   "by": "Alpsdake",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kurodake_seen_from_the_SW.jpg"
+  },
+  "Mount Kōya": {
+   "lat": 34.2125,
+   "lon": 135.58638889,
+   "file": "8ad5fc5c00e6.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Danjogaran_Koyasan12n3200.jpg"
+  },
+  "Mount Osore": {
+   "lat": null,
+   "lon": null,
+   "file": "821508062d75.jpg",
+   "by": "Itoshin87 at Japanese Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Osorezan_Aomori.JPG"
+  },
+  "Mount Usu": {
+   "lat": 42.5435,
+   "lon": 140.8392,
+   "file": "508d7d188141.jpg",
+   "by": "Wakimasa",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%89%E7%8F%A0%E5%B1%B1.jpg"
+  },
+  "Mt. Fuji Panoramic Ropeway": {
+   "lat": 35.50380556,
+   "lon": 138.77419444,
+   "file": "c8ebfd6642b6.jpg",
+   "by": "yosshi",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mt_Kachi_Kachi_Ropeway.jpg"
+  },
+  "Nakanoshima": {
+   "lat": 34.69361111,
+   "lon": 135.49666667,
+   "file": "bfcbfe525476.jpg",
+   "by": "Mc681",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nakanoshima_Skyscrapers_in_201504_001.jpg"
+  },
+  "Nakasatsunai, Hokkaido": {
+   "lat": 42.69805556,
+   "lon": 143.13416667
+  },
+  "Nakazakichō Station": {
+   "lat": 34.7068,
+   "lon": 135.5053,
+   "file": "1f797477b4ce.jpg",
+   "by": "Rsa",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nakazakicho_Station-201106.jpg"
+  },
+  "Nanzo-in": {
+   "lat": 33.619839,
+   "lon": 130.572935,
+   "file": "0108349d4ab9.jpg",
+   "by": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gate_of_Nanzoin_Temple_in_Sasaguri,_Kasuya,_Fukuoka.JPG"
+  },
+  "Nara Park": {
+   "lat": 34.685,
+   "lon": 135.85,
+   "file": "9d6d9ff970ce.jpg",
+   "by": "Feri88",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nara_Park_-_panoramio_(2).jpg"
+  },
+  "Naruto whirlpools": {
+   "lat": 34.23833333,
+   "lon": 134.65138889,
+   "file": "10b3743180bb.jpg",
+   "by": "Unknown author",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NarutoStraitFlow.jpg"
+  },
+  "Niseko, Hokkaido": {
+   "lat": 42.8,
+   "lon": 140.68333333,
+   "file": "f458495dad1f.jpg",
+   "by": "No machine-readable author provided. Oga~commonswiki assumed (based on copyright",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mt-nisekoannupuri-summer.jpg"
+  },
+  "Niseko-Shakotan-Otaru Kaigan Quasi-National Park": {
+   "lat": 42.89111111,
+   "lon": 140.55166667
+  },
+  "Nishiki Market": {
+   "lat": 35.00502778,
+   "lon": 135.76613889,
+   "file": "4dadffca35a7.jpg",
+   "by": "matsuyuki",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_matsuyuki.jpg"
+  },
+  "Oirase River": {
+   "lat": 40.60777778,
+   "lon": 141.46111111,
+   "file": "41b60a8ddecc.jpg",
+   "by": "toshinori baba",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oirase_keiryuu.JPG"
+  },
+  "Osaka Castle": {
+   "lat": 34.68722222,
+   "lon": 135.52583333,
+   "file": "36f521c3f3c9.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg"
+  },
+  "Otaru": {
+   "lat": 43.18333333,
+   "lon": 141,
+   "file": "e5ca42992f83.jpg",
+   "by": "Sho Horiuchi",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Otaru_Canal_Dusk_in_summer.jpg"
+  },
+  "Oyama Shrine": {
+   "lat": null,
+   "lon": null
+  },
+  "Peace Stadium Connected by SoftBank": {
+   "lat": 32.75878,
+   "lon": 129.86497,
+   "file": "bb31dd0496a0.jpg",
+   "by": "Marine-Blue",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PEACE_STADIUM_20241209.jpg"
+  },
+  "Philosopher's Walk": {
+   "lat": 35.02512778,
+   "lon": 135.79616667,
+   "file": "f65efe75663b.jpg",
+   "by": "David Monniaux",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Japan_Kyoto_philosophers_walk_DSC00297.jpg"
+  },
+  "Ponto-chō": {
+   "lat": 35.007969,
+   "lon": 135.771111,
+   "file": "5f2681781ca4.jpg",
+   "by": "Wolfiewolf from Pontocho street in Nakagyo, Kyoto",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pontocho_by_Wolfiewolf_in_Nabeyacho,_Kyoto.jpg"
+  },
+  "Rausu, Hokkaido": {
+   "lat": 44.01666667,
+   "lon": 145.18333333
+  },
+  "Sado Island": {
+   "lat": 38.0675,
+   "lon": 138.3975,
+   "file": "af86b410756a.jpg",
+   "by": "JH0WJF",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sado_Shukunegi.jpg"
+  },
+  "Sensō-ji": {
+   "lat": 35.71472222,
+   "lon": 139.79675,
+   "file": "4ea64d169f1f.jpg",
+   "by": "Akonnchiroll",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg"
+  },
+  "Shakotan Peninsula": {
+   "lat": 43.333688,
+   "lon": 140.346214,
+   "file": "709c588e1188.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:130823_Cape_Shakotan_Shakotan_Hokkaido_Japan01s3.jpg"
+  },
+  "Shimoda, Shizuoka": {
+   "lat": 34.67952778,
+   "lon": 138.94530556,
+   "file": "610e8ded6dfb.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Shimoda_Port_Shimodau_Shizuoka_pref_Japan02s.jpg"
+  },
+  "Shinjuku Golden Gai": {
+   "lat": 35.69388889,
+   "lon": 139.70472222,
+   "file": "682635b24655.jpg",
+   "by": "urbz",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:G2_Street_20090626_2.jpg"
+  },
+  "Shirahama, Wakayama": {
+   "lat": 33.68166667,
+   "lon": 135.34444444
+  },
+  "Shirakawa, Gifu (village)": {
+   "lat": 36.27094444,
+   "lon": 136.89855556,
+   "file": "57a37fd35216.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Ogi_Shirakawa-g%C5%8D,_Gifu,_Japan.jpg"
+  },
+  "Shiretoko Goko Lakes": {
+   "lat": 44.12555556,
+   "lon": 145.08111111,
+   "file": "30cef9284882.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg"
+  },
+  "Shiretoko National Park": {
+   "lat": 44.1,
+   "lon": 145.18333333,
+   "file": "432f90d4d9c2.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:140829_Track_Near_Furepe_Falls_Shiretoko_Hokkaido_Japan00s3.jpg"
+  },
+  "Sumidagawa Fireworks Festival": {
+   "lat": null,
+   "lon": null,
+   "file": "a9959667f4f6.jpg",
+   "by": "Shin-改 T",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hanabi_in_Adachi-ku1.jpg"
+  },
+  "Suwa Shrine (Nagasaki)": {
+   "lat": 32.75444444,
+   "lon": 129.88166667,
+   "file": "ce274d13183a.jpg",
+   "by": "Fg2",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nagasaki-Suwa-Shrine-1558.jpg"
+  },
+  "Sōunkyō": {
+   "lat": 43.7284,
+   "lon": 142.9498,
+   "file": "2c2aac469382.jpg",
+   "by": "Daigaku2051",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:HPIM2742.JPG"
+  },
+  "Takeshita Street": {
+   "lat": 35.6685,
+   "lon": 139.7054,
+   "file": "8ea0ce55b9bd.jpg",
+   "by": "Rs1421",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:JRE-Harajuku-Station-07.jpg"
+  },
+  "Tanegashima Space Center": {
+   "lat": 30.4,
+   "lon": 130.97,
+   "file": "aae1180eed04.jpg",
+   "by": "ウニウニ",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Osaki_Range.jpg"
+  },
+  "Tenjin Matsuri": {
+   "lat": null,
+   "lon": null,
+   "file": "1991d2fcd5a9.jpg",
+   "by": "663highland",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:120725_Osaka_Tenjinmatsuri_Japan08bs.jpg"
+  },
+  "Tottori Sand Dunes": {
+   "lat": 35.54,
+   "lon": 134.2275,
+   "file": "a47d154a9275.jpg",
+   "by": "Hashi photo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tottori-Sakyu_Tottori_Japan.JPG"
+  },
+  "Tower of the Sun": {
+   "lat": 34.80963889,
+   "lon": 135.53230556
+  },
+  "Toyama (city)": {
+   "lat": 36.69591667,
+   "lon": 137.21369444
+  },
+  "Tōdai-ji": {
+   "lat": 34.68916667,
+   "lon": 135.83972222,
+   "file": "37c5eda6de97.jpg",
+   "by": "Wiiii",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg"
+  },
+  "Ueno Park": {
+   "lat": 35.71222222,
+   "lon": 139.77111111,
+   "file": "5fb7f9472274.jpg",
+   "by": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ueno_park.jpg"
+  },
+  "Yasaka Pagoda": {
+   "lat": 34.99855,
+   "lon": 135.77925,
+   "file": "9a16d0dea345.jpg",
+   "by": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg"
+  },
+  "Ōhori Park": {
+   "lat": 33.58586111,
+   "lon": 130.37625,
+   "file": "b3f19ccb17f6.jpg",
+   "by": "Tzuhsun Hsu from Taipei, Taiwan",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92_(3360365578).jpg"
+  },
+  "Ōsaka Station": {
+   "lat": 34.7025,
+   "lon": 135.49611111,
+   "file": "aabe0d6b4a91.jpg",
+   "by": "Sakai Yayoi",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:JR_Osaka_Station_2026.jpg"
+  }
+ }
+}

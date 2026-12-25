@@ -1,0 +1,735 @@
+{
+ "dev": [
+  {
+   "q": "Where should I go in autumn?",
+   "tool": "rank_places",
+   "season": "autumn"
+  },
+  {
+   "q": "best places in japan for winter",
+   "tool": "rank_places",
+   "season": "winter",
+   "country": "Japan"
+  },
+  {
+   "q": "When is the best time to visit Kyoto?",
+   "tool": "rank_seasons",
+   "places": [
+    "Kyoto"
+   ]
+  },
+  {
+   "q": "Is Tokyo worth it in summer?",
+   "tool": "place",
+   "places": [
+    "Tokyo"
+   ],
+   "season": "summer"
+  },
+  {
+   "q": "Kyoto or Osaka in spring?",
+   "tool": "compare",
+   "places": [
+    "Kyoto",
+    "Osaka"
+   ],
+   "season": "spring"
+  },
+  {
+   "q": "What goes wrong in Hokkaido in winter?",
+   "tool": "problems",
+   "places": [
+    "Hokkaido"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "how sure are you about Nagano?",
+   "tool": "trust",
+   "places": [
+    "Nagano"
+   ]
+  },
+  {
+   "q": "Do I need a visa for Japan?",
+   "tool": "none"
+  },
+  {
+   "q": "I'm broke, where can I go in summer",
+   "tool": "rank_places",
+   "season": "summer",
+   "budget": "budget"
+  },
+  {
+   "q": "which month should I do Sapporo",
+   "tool": "rank_seasons",
+   "places": [
+    "Hokkaido"
+   ]
+  },
+  {
+   "q": "tell me about Hiroshima",
+   "tool": "place",
+   "places": [
+    "Hiroshima"
+   ]
+  },
+  {
+   "q": "Compare Tokyo, Kyoto and Nara",
+   "tool": "compare",
+   "places": [
+    "Tokyo",
+    "Kyoto",
+    "Nara"
+   ]
+  },
+  {
+   "q": "what are the downsides of Okinawa",
+   "tool": "problems",
+   "places": [
+    "Okinawa"
+   ]
+  },
+  {
+   "q": "somewhere to see cherry blossoms",
+   "tool": "rank_places",
+   "season": "spring"
+  },
+  {
+   "q": "what do people say about cash only places?",
+   "tool": "evidence"
+  },
+  {
+   "q": "how much is a flight to Tokyo",
+   "tool": "none"
+  },
+  {
+   "q": "Is January a good time for Tohoku?",
+   "tool": "place",
+   "places": [
+    "Tohoku"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "where in korea should i go in october",
+   "tool": "rank_places",
+   "season": "autumn",
+   "country": "South Korea"
+  },
+  {
+   "q": "luxury trip in spring, any ideas?",
+   "tool": "rank_places",
+   "season": "spring",
+   "budget": "splurge"
+  },
+  {
+   "q": "can I trust these scores?",
+   "tool": "trust"
+  },
+  {
+   "q": "Should I skip Mount Fuji in August",
+   "tool": "place",
+   "places": [
+    "Mount Fuji"
+   ],
+   "season": "summer"
+  },
+  {
+   "q": "Seoul vs Busan",
+   "tool": "compare",
+   "places": [
+    "Seoul",
+    "Busan"
+   ]
+  },
+  {
+   "q": "any clips about sold out tickets",
+   "tool": "evidence"
+  },
+  {
+   "q": "what's the weather in Osaka tomorrow",
+   "tool": "none"
+  },
+  {
+   "q": "best season for Fukuoka on a budget",
+   "tool": "rank_seasons",
+   "places": [
+    "Kyushu"
+   ],
+   "budget": "budget"
+  }
+ ],
+ "test": [
+  {
+   "q": "I have time off in February, where would you send me?",
+   "tool": "rank_places",
+   "season": "winter"
+  },
+  {
+   "q": "Got two weeks in July and want to stay in Japan. Top picks?",
+   "tool": "rank_places",
+   "season": "summer",
+   "country": "Japan"
+  },
+  {
+   "q": "is it dumb to do kyoto in august",
+   "tool": "place",
+   "places": [
+    "Kyoto"
+   ],
+   "season": "summer"
+  },
+  {
+   "q": "When would you go to Kanazawa?",
+   "tool": "rank_seasons",
+   "places": [
+    "Hokuriku"
+   ]
+  },
+  {
+   "q": "Nara's nicest time of year?",
+   "tool": "rank_seasons",
+   "places": [
+    "Nara"
+   ]
+  },
+  {
+   "q": "torn between Hakone area and Nagano for winter",
+   "tool": "compare",
+   "places": [
+    "Hakone",
+    "Nagano"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "Which is better in the fall, Hiroshima or Takayama?",
+   "tool": "compare",
+   "places": [
+    "Hiroshima",
+    "Takayama"
+   ],
+   "season": "autumn"
+  },
+  {
+   "q": "What should I watch out for in Tokyo during summer?",
+   "tool": "problems",
+   "places": [
+    "Tokyo"
+   ],
+   "season": "summer"
+  },
+  {
+   "q": "why do people have a bad time in Osaka",
+   "tool": "problems",
+   "places": [
+    "Osaka"
+   ]
+  },
+  {
+   "q": "How many clips is the Shikoku score based on?",
+   "tool": "trust",
+   "places": [
+    "Shikoku"
+   ]
+  },
+  {
+   "q": "are you just making these numbers up",
+   "tool": "trust"
+  },
+  {
+   "q": "my grandma can't handle heat, where in the winter?",
+   "tool": "rank_places",
+   "season": "winter"
+  },
+  {
+   "q": "cheap places for when the leaves change colour",
+   "tool": "rank_places",
+   "season": "autumn",
+   "budget": "budget"
+  },
+  {
+   "q": "spring break ideas in China",
+   "tool": "rank_places",
+   "season": "spring",
+   "country": "China"
+  },
+  {
+   "q": "did anyone mention the last bus leaving early?",
+   "tool": "evidence"
+  },
+  {
+   "q": "find me quotes on long queues",
+   "tool": "evidence"
+  },
+  {
+   "q": "Can you book me a hotel in Kyoto?",
+   "tool": "none"
+  },
+  {
+   "q": "who won the world cup",
+   "tool": "none"
+  },
+  {
+   "q": "What's the exchange rate for yen?",
+   "tool": "none"
+  },
+  {
+   "q": "Thinking of Naoshima. Good idea in May?",
+   "tool": "place",
+   "places": [
+    "Shikoku"
+   ],
+   "season": "spring"
+  },
+  {
+   "q": "thoughts on Jeju",
+   "tool": "place",
+   "places": [
+    "Jeju"
+   ]
+  },
+  {
+   "q": "I want snow and I don't care about money",
+   "tool": "rank_places",
+   "season": "winter",
+   "budget": "splurge"
+  },
+  {
+   "q": "Sendai in December: yes or no",
+   "tool": "place",
+   "places": [
+    "Tohoku"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "Out of Beijing, Shanghai and Chengdu, which wins?",
+   "tool": "compare",
+   "places": [
+    "Beijing",
+    "Shanghai",
+    "Sichuan"
+   ]
+  },
+  {
+   "q": "is spring or autumn better for Seoul?",
+   "tool": "rank_seasons",
+   "places": [
+    "Seoul"
+   ]
+  }
+ ],
+ "hard": [
+  {
+   "q": "wheres good in hokaido durng winter",
+   "tool": "place",
+   "places": [
+    "Hokkaido"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "Kyotoo in atumn??",
+   "tool": "place",
+   "places": [
+    "Kyoto"
+   ],
+   "season": "autumn"
+  },
+  {
+   "q": "I've already decided on Osaka, just tell me which part of the year",
+   "tool": "rank_seasons",
+   "places": [
+    "Osaka"
+   ]
+  },
+  {
+   "q": "Going with my parents over Obon, somewhere calm",
+   "tool": "rank_places",
+   "season": "summer"
+  },
+  {
+   "q": "The old capital with all the temples, what season?",
+   "tool": "rank_seasons",
+   "places": [
+    "Kyoto"
+   ]
+  },
+  {
+   "q": "Which Korean island is good for a honeymoon, and is it nice in May?",
+   "tool": "place",
+   "places": [
+    "Jeju"
+   ],
+   "season": "spring"
+  },
+  {
+   "q": "Everyone says Kyoto is a nightmare. What exactly is so bad?",
+   "tool": "problems",
+   "places": [
+    "Kyoto"
+   ]
+  },
+  {
+   "q": "We fly out on 3 November. Suggestions?",
+   "tool": "rank_places",
+   "season": "autumn"
+  },
+  {
+   "q": "I can only travel when it's cold. Best bet in Japan?",
+   "tool": "rank_places",
+   "season": "winter",
+   "country": "Japan"
+  },
+  {
+   "q": "Would you rather do Tohoku or stay in the big city, Tokyo?",
+   "tool": "compare",
+   "places": [
+    "Tohoku",
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "Is there enough data behind your Kyushu number?",
+   "tool": "trust",
+   "places": [
+    "Kyushu"
+   ]
+  },
+  {
+   "q": "Not a fan of crowds. Is Seoul in April a mistake?",
+   "tool": "place",
+   "places": [
+    "Seoul"
+   ],
+   "season": "spring"
+  },
+  {
+   "q": "Could I get around Shanghai without a foreign card working?",
+   "tool": "evidence"
+  },
+  {
+   "q": "Suggest me a good ramen restaurant in Fukuoka",
+   "tool": "none"
+  },
+  {
+   "q": "Is it safe to drink tap water in China?",
+   "tool": "none"
+  },
+  {
+   "q": "What do I need to pack for Hokkaido?",
+   "tool": "none"
+  },
+  {
+   "q": "If money were tight, spring or autumn for Tokyo?",
+   "tool": "rank_seasons",
+   "places": [
+    "Tokyo"
+   ],
+   "budget": "budget"
+  },
+  {
+   "q": "Hiroshima gets a low score. Convince me it's not random",
+   "tool": "trust",
+   "places": [
+    "Hiroshima"
+   ]
+  },
+  {
+   "q": "beach weather trip, Japan only",
+   "tool": "rank_places",
+   "season": "summer",
+   "country": "Japan"
+  },
+  {
+   "q": "Between Yunnan and Guangxi I can only do one this winter",
+   "tool": "compare",
+   "places": [
+    "Yunnan",
+    "Guangxi"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "What tripped people up on trains around Nagano?",
+   "tool": "problems",
+   "places": [
+    "Nagano"
+   ]
+  },
+  {
+   "q": "peak foliage, high budget, anywhere in Korea",
+   "tool": "rank_places",
+   "season": "autumn",
+   "budget": "splurge",
+   "country": "South Korea"
+  },
+  {
+   "q": "My mate said Okinawa in June is a washout. True?",
+   "tool": "place",
+   "places": [
+    "Okinawa"
+   ],
+   "season": "summer"
+  },
+  {
+   "q": "Has anybody been turned away because a place was shut?",
+   "tool": "evidence"
+  },
+  {
+   "q": "Rank Tokyo, Seoul and Beijing for a summer trip",
+   "tool": "compare",
+   "places": [
+    "Tokyo",
+    "Seoul",
+    "Beijing"
+   ],
+   "season": "summer"
+  }
+ ],
+ "reach_dev": [
+  {
+   "q": "is it hard without speaking Japanese?",
+   "tool": "evidence"
+  },
+  {
+   "q": "can I get by without speaking Japanese",
+   "tool": "evidence"
+  },
+  {
+   "q": "places that felt peaceful",
+   "tool": "evidence"
+  },
+  {
+   "q": "somewhere to soak in hot water",
+   "tool": "evidence"
+  },
+  {
+   "q": "are the trains crowded in Tokyo?",
+   "tool": "evidence",
+   "places": [
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "is public transport reliable",
+   "tool": "evidence"
+  },
+  {
+   "q": "were restaurants fully booked in Kyoto?",
+   "tool": "evidence",
+   "places": [
+    "Kyoto"
+   ]
+  },
+  {
+   "q": "do I need cash in Japan",
+   "tool": "evidence"
+  },
+  {
+   "q": "is Hokkaido doable without a car?",
+   "tool": "evidence",
+   "places": [
+    "Hokkaido"
+   ]
+  },
+  {
+   "q": "is Kyoto or Osaka more crowded?",
+   "tool": "evidence",
+   "places": [
+    "Kyoto",
+    "Osaka"
+   ]
+  },
+  {
+   "q": "how much time do I need there",
+   "tool": "evidence"
+  },
+  {
+   "q": "is the language barrier a problem in Osaka?",
+   "tool": "evidence",
+   "places": [
+    "Osaka"
+   ]
+  },
+  {
+   "q": "where in Japan should I go in summer to avoid crowds",
+   "tool": "rank_places",
+   "season": "summer",
+   "country": "Japan"
+  },
+  {
+   "q": "I hate crowds, is Kyoto worth it in spring?",
+   "tool": "place",
+   "places": [
+    "Kyoto"
+   ],
+   "season": "spring"
+  },
+  {
+   "q": "best time to visit Tokyo to avoid queues",
+   "tool": "rank_seasons",
+   "places": [
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "best sushi restaurant in Tokyo",
+   "tool": "none",
+   "places": [
+    "Tokyo"
+   ]
+  }
+ ],
+ "reach_test": [
+  {
+   "q": "Do Japanese people mind if I only speak English?",
+   "tool": "evidence"
+  },
+  {
+   "q": "did the snow make driving scary in Hokkaido?",
+   "tool": "evidence",
+   "places": [
+    "Hokkaido"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "where in Japan is good with a toddler",
+   "tool": "evidence"
+  },
+  {
+   "q": "were hotels overpriced in Kyoto during cherry blossom season?",
+   "tool": "evidence",
+   "places": [
+    "Kyoto"
+   ],
+   "season": "spring"
+  },
+  {
+   "q": "is it easy to pay by card in Japan",
+   "tool": "evidence"
+  },
+  {
+   "q": "how long were the queues for ramen in Tokyo",
+   "tool": "evidence",
+   "places": [
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "do buses run often in Tohoku",
+   "tool": "evidence",
+   "places": [
+    "Tohoku"
+   ]
+  },
+  {
+   "q": "is Japan good for vegetarians",
+   "tool": "evidence"
+  },
+  {
+   "q": "places that were closed",
+   "tool": "evidence"
+  },
+  {
+   "q": "can you see wild animals in Hokkaido",
+   "tool": "evidence",
+   "places": [
+    "Hokkaido"
+   ]
+  },
+  {
+   "q": "how reliable are the buses in rural Japan",
+   "tool": "evidence"
+  },
+  {
+   "q": "is it boring travelling alone in Japan",
+   "tool": "evidence"
+  },
+  {
+   "q": "did anyone get sick of temples in Kyoto",
+   "tool": "evidence",
+   "places": [
+    "Kyoto"
+   ]
+  },
+  {
+   "q": "is Takayama too touristy?",
+   "tool": "evidence",
+   "places": [
+    "Takayama"
+   ]
+  },
+  {
+   "q": "how humid does Osaka get in summer",
+   "tool": "evidence",
+   "places": [
+    "Osaka"
+   ],
+   "season": "summer"
+  },
+  {
+   "q": "are locals friendly in Osaka",
+   "tool": "evidence",
+   "places": [
+    "Osaka"
+   ]
+  },
+  {
+   "q": "is the Fuji ropeway often shut in winter",
+   "tool": "evidence",
+   "places": [
+    "Mount Fuji"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "somewhere quiet in Japan for autumn",
+   "tool": "rank_places",
+   "season": "autumn",
+   "country": "Japan"
+  },
+  {
+   "q": "is Nara a good idea in winter if I hate the cold",
+   "tool": "place",
+   "places": [
+    "Nara"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "how reliable is your score for Tokyo",
+   "tool": "trust",
+   "places": [
+    "Tokyo"
+   ]
+  },
+  {
+   "q": "recommend a cheap hotel in Osaka",
+   "tool": "none"
+  },
+  {
+   "q": "when should I visit Hokkaido if I don't drive",
+   "tool": "rank_seasons",
+   "places": [
+    "Hokkaido"
+   ]
+  },
+  {
+   "q": "Tokyo or Kyoto in winter with kids?",
+   "tool": "compare",
+   "places": [
+    "Tokyo",
+    "Kyoto"
+   ],
+   "season": "winter"
+  },
+  {
+   "q": "do I need a visa if I'm travelling alone",
+   "tool": "none"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask about a trip</title>
+<link rel="icon" href="data:,">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+<header>
+  <div class="brand"><h1>Ask</h1><nav data-here="ask.html"></nav></div>
+</header>
+<p id="notice" hidden><strong>Sample data.</strong> These answers come from made-up clips, so don't plan a trip with them yet.</p>
+<article>
+  <p id="offline" class="lead" hidden>This page needs the local server. Run <code>.venv/bin/python studio/server.py</code> from the project folder, then reload.</p>
+  <div id="tools">
+    <p>Answers come only from the clips and the model's scores. If the clips don't cover something, it says so.</p>
+    <div id="ideas" class="ideas"></div>
+    <div id="chat" class="chat" aria-live="polite"></div>
+    <form id="ask" class="askbar"><div class="line"><input id="q" required maxlength="500" placeholder="Kyoto or Osaka in spring?" aria-label="Your question" autocomplete="off"><button class="primary">Ask</button></div></form>
+  </div>
+</article>
+<script src="lib/d3.min.js"></script>
+<script src="shared.js"></script>
+<script src="ask.js"></script>
+</body>
+</html>

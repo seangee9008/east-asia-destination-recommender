@@ -1,0 +1,13 @@
+.venv/
+data/
+models/
+__pycache__/
+.pytest_cache/
+.bootstrap/
+web/local/
+web/demo/.parts/
+*.zip
+*.log
+.env
+.DS_Store
+.vscode/
